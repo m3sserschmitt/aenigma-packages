@@ -1,0 +1,40 @@
+Architectures: amd64 arm64 all
+Codename: stable
+Components: main
+Date: Sun, 27 Dec 2026 19:50:09 +0000
+Description: Repository containing packages for Aenigma - Federated messaging system
+Label: Aenigma
+Origin: Aenigma
+Suite: stable
+MD5Sum:
+ 2db9b7ee57f3d68d7ee5374e6dbbc4c6              233 Release
+ 796d7a270c434e33f579b322a27c3555              556 main/binary-all/Packages
+ b6a04bbfa352d8e00faf9eccb0e7ee14              393 main/binary-all/Packages.gz
+ a9af9cf7414f68b3053146bb640eb62f             3731 main/binary-amd64/Packages
+ b6dee0d1274a589e1f8a8ec96a9fa362             1109 main/binary-amd64/Packages.gz
+ 1bf8e8762b552db2c1d3e3fd7673a9a5             3731 main/binary-arm64/Packages
+ dcc3e7aad73631054aef2183247738bc             1112 main/binary-arm64/Packages.gz
+SHA1:
+ 9315a7106cf5b4f655b1d6457b9dd632d618b1b5              233 Release
+ f31c2a65fb36e0325602d502156a44b172efe1e4              556 main/binary-all/Packages
+ 08721da75c8d182c87999584c04bf500cda39593              393 main/binary-all/Packages.gz
+ e4d9a3133d66c3785be4ff3e5e802bebe2ea0a8a             3731 main/binary-amd64/Packages
+ 137ca88082d0be57922b30485598fabcb7f236d2             1109 main/binary-amd64/Packages.gz
+ 400a6837f0c643818a2086a0a473c27df72a5582             3731 main/binary-arm64/Packages
+ ed9effc25bf2d76c51d4bfd37dc57f7dd350c481             1112 main/binary-arm64/Packages.gz
+SHA256:
+ a1ecb14ab9eac5acff234fb179b6cf24e49065381afc31b340454dc8b27a0bed              233 Release
+ 460f0f8455e6617db4a8bd466d566577e3537972a96bbbe61bb29c1487005417              556 main/binary-all/Packages
+ 60704d70dbc80ece93bf445b8819aaa48e91c931ab51f2506242bccfde53f4ec              393 main/binary-all/Packages.gz
+ c3aa603fd1ed93ccf685c9e416eeab973d941c5458f60fac4cf4c70bc354fd36             3731 main/binary-amd64/Packages
+ e7ba01919d542cc122ea8610744601e3132123279cc2ea7e111e10f3e79e16a8             1109 main/binary-amd64/Packages.gz
+ 89f1da4095a7314ea855459913865011d1d82fe64d885a89fbf71beb6e602e07             3731 main/binary-arm64/Packages
+ 1bb0adc781d2a639c34b406a07358cc4b0dea2a0b63444418037c834807d553e             1112 main/binary-arm64/Packages.gz
+SHA512:
+ 7bdd2d8061c9bc4040d363ef03f000a5eaa255b07b27014bd9070b137f88d53a769343a08f4716b936332ec5e1c866664a3d6445acb211e5cae94c94213f1659              233 Release
+ 155b4ace3c6f85ba23568ac61247fe9796e71de531a1a77775cb4a5d075a6439e34cf6e12b5e6987052dd7e38e9cf59a71ebff8a61275d03f865164b30d7a30d              556 main/binary-all/Packages
+ 04cb28d44418ae0d2dd500e3f940f2c10ee9742bb4d652915492bdc80e749e5d34e82627f53d08e9f66ef439390bc2b0871f16f73a7ef50b15309952cdb93de2              393 main/binary-all/Packages.gz
+ afd23980788e7c13100809183feddc99674d1f1a0f49d509b91095bb261edb5e7d05b995e88385f75a6f8f012dca1ef408d163f0c83cb99e0cd628fd0c140c8a             3731 main/binary-amd64/Packages
+ 6b22114653661f17044b88bfd58cf5702c60c0a2ad779eb76167c76eaf36ba6c94202c847f35a3dd12a95e3d43c23a66cfe3d4576d194fc6905ace003af0209e             1109 main/binary-amd64/Packages.gz
+ e61362fde668064deeb4fb4d1aa679103b52af71d7df28ce3568ad12078e937684c9acc16992cdc23d0536b97988959c3f24fd0e99b4535ae269b6c259fe835d             3731 main/binary-arm64/Packages
+ ef05fe607a994856d9c411726763a95f0bd7b168996d066455af6e7c4dd864b268c18e3b221e218725f6ac324eb46750119a7e4274d249bdf9cfda83c0feb367             1112 main/binary-arm64/Packages.gz
